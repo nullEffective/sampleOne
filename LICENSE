@@ -1,0 +1,35 @@
+All Rights Reserved, No AI Use License
+
+Copyright (c) 2024-2026 Stephen Leonard. All rights reserved.
+
+This repository and its contents (the "Software") are proprietary. No license
+or other right to use, copy, modify, merge, publish, distribute, sublicense, or
+sell the Software is granted, expressly or by implication, without the prior
+written permission of the copyright holder.
+
+AI USE PROHIBITION
+
+No AI System may use the Software for any reason, and no person or entity may
+use the Software with, in, or for an AI System for any reason. This includes,
+without limitation, accessing, scraping, ingesting, indexing, embedding,
+analyzing, summarizing, reproducing, or modifying the Software; using it as
+input, prompt, context, or retrieval data; and using it to train, fine-tune,
+evaluate, test, distill, or develop any AI System or dataset.
+
+"AI System" means any machine learning or artificial intelligence model,
+including large language models and other generative models, and any product,
+service, agent, crawler, or tool that uses or supplies data to one.
+
+Exception: this prohibition does not apply to AI Systems operated by the
+copyright holder, or at the copyright holder's direction and on the copyright
+holder's behalf.
+
+THIRD-PARTY MATERIAL
+
+Third-party material included in this repository remains under its own license
+and ownership. Nothing in this file claims rights in, or changes the terms of,
+that material.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED. IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM,
+DAMAGES OR OTHER LIABILITY ARISING FROM THE SOFTWARE OR ITS USE.
